@@ -1792,7 +1792,7 @@ function toggleTheme(){
 </div>
 <script>
 (function(){
-  if('serviceWorker' in navigator) navigator.serviceWorker.register('/Wppcr/sw.js', {scope:'/Wppcr/'}).catch(function(){});
+  if('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js', {scope:'./'}).catch(function(){});
   if(window.matchMedia('(display-mode:standalone)').matches||navigator.standalone)return;
   if(localStorage.getItem('pcr-a2hs'))return;
   var ua=navigator.userAgent;
