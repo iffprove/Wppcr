@@ -1,4 +1,4 @@
-const CACHE = 'pcr-1798496488';
+const CACHE = 'pcr-1798497857';
 const PRECACHE = [
   './',
   './index.html',
