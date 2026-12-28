@@ -4,6 +4,7 @@ const PRECACHE = [
   './index.html',
   './tools/color-mixer.html',
   './tools/stencil-maker.html',
+  './terms.html',
   './images/icon-192.png',
   './images/icon-512.png',
   './manifest.json'
