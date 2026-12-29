@@ -53,7 +53,7 @@
     "latitude": -31.9505,
     "longitude": 115.8605
   },
-  "areaServed": {"@type": "AdministrativeArea", "name": "Perth, Western Australia"},
+  "areaServed": [{"@type": "City", "name": "Perth"}, {"@type": "City", "name": "Bunbury"}, {"@type": "City", "name": "Albany"}, {"@type": "State", "name": "Western Australia"}],
   "priceRange": "$$",
   "sameAs": ["https://share.google/soAwuiQ9dXYgp01Za"]
 }
@@ -97,8 +97,8 @@
     },
     {
       "@type": "Question",
-      "name": "Do you service all areas of Perth?",
-      "acceptedAnswer": {"@type": "Answer", "text": "Yes — we cover the entire Perth metropolitan area, from Yanchep in the north to Mandurah in the south, and from Cottesloe on the coast to the Hills in the east."}
+      "name": "What areas do you cover?",
+      "acceptedAnswer": {"@type": "Answer", "text": "We cover the entire Perth metropolitan area, from Yanchep in the north to Mandurah in the south, and from Cottesloe on the coast to the Hills in the east. We also travel to regional WA, including Bunbury and Albany. We group regional jobs into trips over a few days, so send us your photos and we'll tell you when we're next in your area. Regional bookings need a 50% deposit."}
     }
   ]
 }
@@ -729,6 +729,10 @@
         <div class="suburb">Cockburn</div><div class="suburb">Swan Valley</div><div class="suburb">Kalamunda</div>
       </div>
       <p style="font-size:12px;color:var(--muted);margin-top:16px;letter-spacing:1px">+ all surrounding suburbs. Not listed? Just ask.</p>
+      <div class="regional-note reveal">
+        <div class="regional-title">Regional WA too</div>
+        <p>We also travel to regional areas such as <strong>Bunbury</strong> and <strong>Albany</strong>. We plan regional trips over a few days so we can fit in several jobs. Send us your photos and we&rsquo;ll let you know when we&rsquo;re next heading your way. Regional bookings need a 50% deposit.</p>
+      </div>
     </div>
     <div>
       <p class="section-label reveal">How To Get Started</p>
@@ -951,11 +955,11 @@
       </div>
       <div class="faq-item">
         <button class="faq-q" aria-expanded="false" onclick="toggleFaq(this)">
-          <span>Do you service all areas of Perth?</span>
+          <span>What areas do you cover?</span>
           <span class="faq-icon">+</span>
         </button>
         <div class="faq-a">
-          <p>Yes — we cover the entire Perth metropolitan area, from Yanchep in the north to Mandurah in the south, and from Cottesloe on the coast to the Hills in the east. If you're unsure whether we cover your area, just ask — we'll always try to accommodate.</p>
+          <p>We cover the entire Perth metropolitan area, from Yanchep in the north to Mandurah in the south, and from Cottesloe on the coast to the Hills in the east. We also travel to regional WA, including Bunbury and Albany. We group regional jobs into trips over a few days, so send us your photos and we'll tell you when we're next in your area. Regional bookings need a 50% deposit.</p>
         </div>
       </div>
     </div>
@@ -1683,3 +1687,8 @@ function toggleTheme(){
 })();
 </script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "107a5c88785444d6afe2107d97cf202f"}'></script><!-- End Cloudflare Web Analytics -->
+<style>
+  .regional-note{margin-top:28px;padding:20px 22px;border:1px solid rgba(var(--neon-rgb),.35);border-radius:16px;background:rgba(var(--neon-rgb),.06)}
+  .regional-title{font-family:'Bebas Neue',sans-serif;font-size:26px;letter-spacing:1px;color:var(--neon);margin-bottom:6px}
+  .regional-note p{font-size:14px;line-height:1.7;color:rgba(var(--text-rgb),.7)}
+</style>
