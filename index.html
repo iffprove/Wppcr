@@ -1470,6 +1470,8 @@
       }else{
         const msg=data.error==='verification_failed'
           ?'Verification failed — please refresh the page and try again'
+          :data.error==='rate_limited'
+          ?'Too many requests — please email info@perthchiprepairs.com instead'
           :'Something went wrong — please try again';
         submitBtn.textContent=msg;
         submitBtn.disabled=false;
